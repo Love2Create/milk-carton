@@ -41,9 +41,11 @@ function up () {
 appElement.querySelector('canvas').addEventListener("mousedown", down);
 appElement.querySelector('canvas').addEventListener("mousemove", move);
 appElement.querySelector('canvas').addEventListener("mouseup", up);
+window.addEventListener("mouseup", up);
 appElement.querySelector('canvas').addEventListener("touchstart", down);
 appElement.querySelector('canvas').addEventListener("touchmove", move);
 appElement.querySelector('canvas').addEventListener("touchend", up);
+window.addEventListener("touchend", up);
 
 document.querySelector("#pointerImage").innerHTML = `<img alt="pointer" src="${ENGINE.resorcesRoot}Hand_03.svg" />`;
 document.querySelector("#pointerImage").style.transform = `translateX(-${testScene.testCon.rotation}px)`;
