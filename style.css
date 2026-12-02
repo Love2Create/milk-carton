@@ -18,8 +18,8 @@ body {
 
 #overlay {
   /* pointer-events: none; */
-  width: 0;
-  height: 0;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 /* #app canvas{
@@ -279,7 +279,11 @@ body {
   opacity: 0;
 }
 
-/* #app.is-small~#overlay .marker .marker-conent {
+.marker .marker-conent .close {
+  display: none;
+}
+
+#app.is-small~#overlay .marker .marker-conent {
   position: fixed;
   width: 80vw;
   height: auto;
@@ -293,7 +297,33 @@ body {
   margin: 0;
 }
 
-#app.is-small~#overlay .marker .marker-conent::before {
+#app.is-small~#overlay .marker .marker-conent .close {
+  display: block;
+  width: 1rem;
+  height: 1rem;
+  padding: 0.35rem;
+  font-family: antique-olive, sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #767676;
+  border: 0.1rem solid #767676;
+  border-radius: 50%;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+#app.is-small.item-open::after {
+  content: '';
+  display: block;
+  position: fixed;
+  width: 100vw;
+  height: 100dvh;
+  background-color: rgba(0, 0, 0, .75);
+  z-index: 9;
+}
+
+/* #app.is-small~#overlay .marker .marker-conent::before {
   content: '';
   display: block;
   position: fixed;

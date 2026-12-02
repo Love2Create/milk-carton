@@ -89,8 +89,10 @@ export default class TestController extends ENGINE.BaseController{
             if ([...e.target.classList].includes('active')) {
                 e.target.classList.remove('active');
                 btn.setAttribute('aria-label', 'hot-spot-open');
+                document.querySelector('#app').classList.remove('item-open');
             }
             else {
+                document.querySelector('#app').classList.add('item-open');
                 [...document.querySelectorAll('.marker button')]
                     .filter(item => item.classList.contains('active'))
                     .forEach(item => item.classList.remove('active'));
@@ -110,7 +112,7 @@ export default class TestController extends ENGINE.BaseController{
 
         const content = document.createElement('div');
         content.setAttribute('class', 'marker-conent');
-        content.innerHTML = `<h2>${headline}</h2><p>${text}</p>`;
+        content.innerHTML = `<h2>${headline}</h2><p>${text}</p><a class="close" aria-label="close">x</a>`;
 
         el.append(content);
 
@@ -118,6 +120,12 @@ export default class TestController extends ENGINE.BaseController{
 
 
         this.markers.push({ x, y, z, overlay, headline, text, id, mesh: marker.mesh, el });
+
+        content.querySelector('.close').addEventListener('click', (e) => {
+            e.target.parentNode.parentNode.querySelector('button').classList.remove('active');
+            document.querySelector('#app').classList.remove('item-open');
+        });
+
     }
 
 }
