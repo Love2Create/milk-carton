@@ -102,12 +102,12 @@ body {
 
 .marker .marker-conent {
   /* display: block; */
-  padding: 1.14rem 0.57rem 0.57rem;
+  padding: 1.25rem;
   background-color: rgba(255, 255, 255, 1);
   border: 0px solid #666666;
   border-radius: 0.57rem;
-  min-width: 7.14rem;
-  box-shadow: 0.14rem 0.14rem 0.43rem 0.43rem rgba(0, 0, 0, 0.2);
+  min-width: 10rem;
+  box-shadow: 0rem 0.14rem 0.3rem 0.3rem rgba(0, 0, 0, 0.15);
 }
 
 .marker button.active + .marker-conent {
@@ -117,21 +117,23 @@ body {
 .marker .marker-conent h2 {
   margin: 0;
   padding: 0 0 0.57rem;
-  font-family: "antique-olive-nord", sans-serif;
+  font-family: "antique-olive", sans-serif;
   font-weight: 800;
-  font-size: 1.21rem;
-  color: rgb(49, 125, 94);
+  font-size: 1.5rem;
+  color: #317d5e;
   text-align: left;
+  letter-spacing: 0.05rem;
 }
 
 .marker .marker-conent p {
   margin: 0;
   padding: 0;
-  font-family: "antique-olive-compact", sans-serif;
+  font-family: "antique-olive", sans-serif;
   font-weight: 400;
-  font-size: 1rem;
-  color: rgb(54, 56, 54);
+  font-size: 1.25rem;
+  color: #363836;
   text-align: left;
+  letter-spacing: 0.05rem;
 }
 
 @keyframes show {
@@ -169,52 +171,93 @@ body {
   opacity: 1;
 }
 
+/* Pasture-raised */
 .marker#maker0 {
-
+  
 }
 
 .marker#maker0 .marker-conent {
-  margin-top: 1.71rem;
+  /* margin-top: 1.71rem;
   padding: 0.57rem;
-  min-width: 8.57rem;
+  min-width: 8.57rem; */
+  margin-left: 3rem;
+  margin-top: -8.2rem;
+  min-width: 12rem;
 }
 
 .marker#maker0 button {
 
 }
 
+/* Exceptional Care */
 .marker#maker1 {
 
 }
 
 .marker#maker1 .marker-conent {
-    margin-top: 1.71rem;
+    /* margin-top: 2rem;
     padding: 0.57rem;
-    min-width: 8.57rem;
+    min-width: 8.57rem; */
+    margin-left: 3.45rem;
+    margin-top: -12rem;
+    min-width: 9rem;
 }
 
 .marker#maker1 button {}
 
+
+/* Positive Impact */
 .marker#maker2 {
 
 }
 
 .marker#maker2 .marker-conent {
-    margin-top: 1.71rem;
+    /* margin-top: 1.71rem;
     padding: 0.57rem;
-    min-width: 8.57rem;
+    min-width: 8.57rem; */
+    margin-left: 6rem;
+    margin-top: -11.7rem;
+    min-width: 7.25rem;
 }
 
 .marker#maker2 button {}
 
+/* Fresh Air and Sunshine */
 .marker#maker3 {
 
 }
 
 .marker#maker3 .marker-conent {
-    margin-top: 1.71rem;
+    /* margin-top: 1.71rem;
     padding: 0.57rem;
-    min-width: 8.57rem;
+    min-width: 8.57rem; */
+    margin-left: 0rem;
+    margin-top: -10rem;
+    min-width: 11rem;
+}
+
+/* Always Organic */
+.marker#maker4 {}
+
+.marker#maker4 .marker-conent {
+  /* margin-top: 1.71rem;
+    padding: 0.57rem;
+    min-width: 8.57rem; */
+  margin-left: -2rem;
+  margin-top: -12rem;
+  min-width: 9.5rem;
+}
+
+/* Quality Checked */
+.marker#maker5 {}
+
+.marker#maker5 .marker-conent {
+  /* margin-top: 1.71rem;
+    padding: 0.57rem;
+    min-width: 8.57rem; */
+  margin-left: 3.5rem;
+  margin-top: -8.7rem;
+  min-width: 13rem;
 }
 
 #pointerImage img {
