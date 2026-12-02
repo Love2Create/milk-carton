@@ -319,8 +319,9 @@ body {
   position: fixed;
   width: 100vw;
   height: 100dvh;
-  background-color: rgba(0, 0, 0, .75);
+  background-color: transparent;
   z-index: 9;
+  backdrop-filter: blur(.2rem);
 }
 
 /* #app.is-small~#overlay .marker .marker-conent::before {
