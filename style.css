@@ -281,10 +281,10 @@ body {
 
 
 
-#app.is-small ~ #overlay .marker {
+/* #app.is-small ~ #overlay .marker {
   transform: scale(.8);
 }
 
 #app.is-small~#overlay .marker h2 {
   color: red; 
-}
+} */
