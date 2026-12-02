@@ -141,6 +141,29 @@ function movePointerImage(duration = 1){
     })
 }
 
+function checkRatio() {
+    if (!appElement.querySelector('canvas')) {
+        return;
+    }
+    const canvasBounds = appElement.querySelector('canvas').getBoundingClientRect();
+    const aspectRatio = canvasBounds.width / canvasBounds.height;
+    
+    if (aspectRatio > 0.73) {
+        appElement.classList.add('is-small');
+        appElement.classList.remove('is-big');
+    }
+    else {
+        appElement.classList.remove('is-small');
+        appElement.classList.add('is-big');
+    }
+}
+
+async function manageRatio() {
+    await new Promise(resolve => setTimeout(resolve, 100));
+    checkRatio();
+    manageRatio();
+}
+
 // movePointerImage(.000001);
 
 const observer = new IntersectionObserver(
@@ -167,3 +190,7 @@ PymManager.getInstance().pymOnIncomingMessage((message)=>{
         movePointerImage();
     }
 });
+
+manageRatio();
+
+

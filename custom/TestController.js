@@ -91,6 +91,10 @@ export default class TestController extends ENGINE.BaseController{
                 btn.setAttribute('aria-label', 'hot-spot-open');
             }
             else {
+                [...document.querySelectorAll('.marker button')]
+                    .filter(item => item.classList.contains('active'))
+                    .forEach(item => item.classList.remove('active'));
+                
                 e.target.classList.add('active');
                 btn.setAttribute('aria-label', 'hot-spot-close');
             }
