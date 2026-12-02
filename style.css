@@ -295,22 +295,33 @@ body {
   min-width: unset;
   max-width: unset;
   margin: 0;
+  padding: 2rem 1rem;
 }
 
 #app.is-small~#overlay .marker .marker-conent .close {
   display: block;
-  width: 1rem;
-  height: 1rem;
+  width: 1.5rem;
+  height: 1.5rem;
   padding: 0.35rem;
   font-family: antique-olive, sans-serif;
   font-weight: 400;
-  font-size: 1rem;
+  font-size: 1.25rem;
   color: #767676;
   border: 0.1rem solid #767676;
   border-radius: 50%;
   position: absolute;
   top: 1rem;
   right: 1rem;
+}
+
+#app.is-small~#overlay .marker .marker-conent h2{
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+#app.is-small~#overlay .marker .marker-conent p {
+  font-size: 1.125rem;
+  text-align: center;
 }
 
 #app.is-small.item-open::after {
