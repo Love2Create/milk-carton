@@ -55,7 +55,7 @@ const scaleFactor = .38;
 const markers = [
     {
         x: 0.125 * scaleFactor,
-        y: 7.4 * scaleFactor,
+        y: 7.35 * scaleFactor,
         z: 0.05 * scaleFactor,
         headline: 'Pasture-raised',
         text: 'Our cows graze on lush, organic grass.',
