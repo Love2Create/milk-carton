@@ -160,7 +160,7 @@ function checkRatio() {
 
 async function manageRatio() {
     await new Promise(resolve => setTimeout(resolve, 100));
-    checkRatio();
+    checkRatio()
     manageRatio();
 }
 
