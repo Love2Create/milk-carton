@@ -286,5 +286,5 @@ body {
 }
 
 #app.is-small~#overlay .marker h2 {
-  color: red;
+  /* color: red; */
 }
