@@ -6,8 +6,8 @@ body {
   font-family: antique-olive,sans-serif;
 }
 #app, #overlay, #app canvas{
-  width: 100vw;
-  height: 100vh;
+  width: 100vw !important;
+  height: 100vh !important;
   position: absolute;
   top: 0;
   left: 0;
@@ -279,6 +279,29 @@ body {
   opacity: 0;
 }
 
+/* #app.is-small~#overlay .marker .marker-conent {
+  position: fixed;
+  width: 80vw;
+  height: auto;
+  top: 50dvh;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: all;
+  z-index: 10;
+  min-width: unset;
+  max-width: unset;
+  margin: 0;
+}
+
+#app.is-small~#overlay .marker .marker-conent::before {
+  content: '';
+  display: block;
+  position: fixed;
+  width: 100vw;
+  height: 100dvh;
+  background-color: rgba(0, 0, 0, .75);
+  z-index: 9;
+} */
 
 
 /* #app.is-small ~ #overlay .marker {
